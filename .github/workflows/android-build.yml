@@ -1,6 +1,9 @@
 
 name: Build Makkabaka APK
 
+permissions:
+  contents: write
+  
 on:
   workflow_dispatch:
   push:
